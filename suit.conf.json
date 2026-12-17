@@ -1,0 +1,8 @@
+{
+  "_about": "Juggernaut Antivirus Suit settings. Put the folders your AI agents work in under 'watch'. Anything under 'never_touch' (paths or process names) is never checked, healed or slowed.",
+  "watch": ["/path/to/your/agents/code"],
+  "never_touch": [],
+  "keep_fast": [],
+  "sweep_seconds": 60,
+  "alerts_dir": null
+}
