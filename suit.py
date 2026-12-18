@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""JUGGERNAUT ANTIVIRUS SUIT v1.0.1 - automatic. [by:claude] Opus, 2026-12-17. Eric: "all of it automatic; the AI doesn't juggle
+"""JUGGERNAUT AUTO HEAL SUIT v1.0.1 - automatic. [by:claude] Opus, 2026-12-17. Eric: "all of it automatic; the AI doesn't juggle
 anything; the Scouter lets the AI know if something is wrong; otherwise it just works."
 
 No AI runs a command, turns it on, or approves anything. This daemon (pm2 "suit", low priority):

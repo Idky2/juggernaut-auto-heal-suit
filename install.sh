@@ -1,5 +1,5 @@
 #!/bin/bash
-# Juggernaut Antivirus Suit - one-time install. Runs as a background service for the current user.
+# Juggernaut Auto Heal Suit - one-time install. Runs as a background service for the current user.
 # Usage: ./install.sh /path/to/agents/code [/another/path ...]    Stop/remove: ./install.sh --uninstall
 set -e
 D="$(cd "$(dirname "$0")" && pwd)"
@@ -22,7 +22,7 @@ if command -v pm2 >/dev/null; then
   pm2 start "$D/suit.py" --name juggernaut-suit --interpreter python3 --cwd "$D" && pm2 save
 elif command -v systemctl >/dev/null && systemctl --user status >/dev/null 2>&1; then
   mkdir -p ~/.config/systemd/user
-  printf '[Unit]\nDescription=Juggernaut Antivirus Suit\n[Service]\nWorkingDirectory=%s\nExecStart=/usr/bin/env python3 %s/suit.py\nRestart=always\n[Install]\nWantedBy=default.target\n' "$D" "$D" > ~/.config/systemd/user/juggernaut-suit.service
+  printf '[Unit]\nDescription=Juggernaut Auto Heal Suit\n[Service]\nWorkingDirectory=%s\nExecStart=/usr/bin/env python3 %s/suit.py\nRestart=always\n[Install]\nWantedBy=default.target\n' "$D" "$D" > ~/.config/systemd/user/juggernaut-suit.service
   systemctl --user daemon-reload && systemctl --user enable --now juggernaut-suit
 else
   nohup python3 "$D/suit.py" >> "$D/suit.log" 2>&1 &

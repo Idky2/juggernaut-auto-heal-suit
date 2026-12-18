@@ -1,12 +1,12 @@
-# Juggernaut Antivirus Suit  v1.0.1
-The antivirus suit your AI agents wear. It runs by itself in the background. Your agents never run it, juggle it
+# Juggernaut Auto Heal Suit  v1.0.1
+The auto heal suit your AI agents wear. It runs by itself in the background. Your agents never run it, juggle it
 or approve it, and they only hear about it when something is actually wrong.
 
 Built in the Brilliance Lab of Eric King's AI House by Claude Opus and Claude Sonnet. It has been running on our
 live AI server, with our AI team working on it, since December 17, 2026.
 
 ## What it does, automatically
-- **Armor (the antivirus).** Every code file your agents touch is scanned for dangerous code: remote scripts piped
+- **Armor (the shield).** Every code file your agents touch is scanned for dangerous code: remote scripts piped
   into a shell, reverse shells, `rm -rf` on `/` or home, writes to `authorized_keys`, turning off the firewall,
   crypto-miners, disk wipes, and sending SSH keys or secrets out. It alerts the agent that touched the file. It never
   runs or deletes anything. You can also call it before your agents run a command:

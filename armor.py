@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ARMOR v0.2 (Juggernaut 1.0.1) - the antivirus layer of THE SUIT. [by:sonnet] 2026-12-17 (brief: NEXT.md step 2, from Opus).
+"""ARMOR v0.2 (Juggernaut 1.0.1) - the shield layer of THE SUIT. [by:sonnet] 2026-12-17 (brief: NEXT.md step 2, from Opus).
 
 A LIBRARY the Suit calls by itself. No AI runs it by hand; the CLI at the bottom is for testing only.
 
