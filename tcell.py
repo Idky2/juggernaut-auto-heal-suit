@@ -86,7 +86,8 @@ def diagnose(path):
             if r.returncode:
                 raise SyntaxError(r.stderr.strip().splitlines()[-1] if r.stderr.strip() else "bash syntax error")
         elif ext in (".js", ".mjs") and shutil.which("node"):
-            r = subprocess.run(["node", "--check", path], capture_output=True, text=True, timeout=30)
+            r = subprocess.run(["node", "--check", path], capture_output=True, text=True, timeout=30,  # pm2/IPC vars crash node: drop them
+                               env={k: v for k, v in os.environ.items() if not k.startswith("NODE_CHANNEL")})
             if r.returncode:
                 lines = [l for l in r.stderr.splitlines() if "Error" in l]
                 raise SyntaxError(lines[0] if lines else "node syntax error")
